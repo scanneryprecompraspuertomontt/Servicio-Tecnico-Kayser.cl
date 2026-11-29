@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Inspección Pre-Compra de Autos y Motos en Puerto Montt | Servicio Técnico Kayser</title>
-<meta name="description" content="Inspecciones precompra de autos y motos en Puerto Montt y alrededores, servicio a cargo de un Ingeniero en Mecánica Automotriz y Autotrónica. Autos y SUV $30.000, camionetas $40.000." />
+<meta name="description" content="Inspecciones precompra de autos y motos en Puerto Montt y alrededores a cargo de un Ingeniero en Mecánica Automotriz y Autotrónica. Autos y SUV $30.000, camionetas $40.000." />
 <link rel="canonical" href="https://serviciotecnicokayser.cl/" />
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
@@ -41,16 +41,7 @@
   "sameAs": [
     "https://www.facebook.com/kayser.vass/",
     "https://www.instagram.com/kayservass_pm"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Inspección pre-compra en Puerto Montt",
-    "itemListElement": [
-      {"@type":"Offer","priceCurrency":"CLP","price":"30000","itemOffered":{"@type":"Service","name":"Inspección pre-compra de autos y SUV","description":"Revisión mecánica, visual y eléctrica en terreno, con diagnóstico electrónico e informe de resultados."}},
-      {"@type":"Offer","priceCurrency":"CLP","price":"40000","itemOffered":{"@type":"Service","name":"Inspección pre-compra de camionetas","description":"Incluye revisión del sistema de tracción, diagnóstico electrónico e informe de resultados."}},
-      {"@type":"Offer","priceCurrency":"CLP","price":"45000","itemOffered":{"@type":"Service","name":"Inspección pre-compra de motocicletas","description":"Diagnóstico electrónico específico para motos con escáner Thinkcar e informe de resultados."}}
-    ]
-  }
+  ]
 }
 </script>
 
@@ -276,12 +267,6 @@
 .section-kicker.light { color: rgba(255,255,255,.72); }
 .final-cta h2 { margin: 9px 0 18px; }
 .final-cta p { margin: 0; opacity: .88; }
-.social-links { display: inline-flex; gap: 10px; margin-top: 12px; }
-.social-links a { width: 42px; height: 42px; display: grid; place-items: center; color: var(--white); border: 1px solid #3b3b40; transition: .2s; }
-.social-links a:hover { background: var(--red); border-color: var(--red); }
-.social-links.on-red { display: flex; justify-content: center; margin-top: 4px; }
-.social-links.on-red a { border-color: rgba(255,255,255,.55); }
-.social-links.on-red a:hover { background: var(--white); color: var(--red); border-color: var(--white); }
 .final-actions { display: flex; flex-direction: column; align-items: stretch; gap: 14px; min-width: 280px; }
 .button-light { background: white; color: #111; border-color: white; }
 .button-light:hover { background: #111; color: white; border-color: #111; }
@@ -384,6 +369,77 @@ footer { background: #070708; padding: 55px 0 25px; }
 }
 
 html{background:#0a0a0b}
+
+/* ===== Capa visual pro: marcos, iluminación y hologramas (no altera el layout) ===== */
+:root{ --holo:#5fd4ff; --holo-2:#b98cff; --glow-red:rgba(227,21,28,.45); }
+body{ background:
+  radial-gradient(1200px 600px at 85% -10%, rgba(227,21,28,.10), transparent 60%),
+  radial-gradient(900px 500px at -10% 30%, rgba(95,212,255,.05), transparent 60%),
+  var(--bg); }
+body::after{ content:""; position:fixed; inset:0; pointer-events:none; z-index:100; opacity:.035;
+  background-image:repeating-linear-gradient(0deg,#fff 0 1px,transparent 1px 3px); mix-blend-mode:overlay; }
+.topbar{ box-shadow:0 1px 0 rgba(227,21,28,.35), 0 10px 40px -20px var(--glow-red); }
+.topbar::after{ content:""; position:absolute; left:0; right:0; bottom:-1px; height:1px; pointer-events:none;
+  background:linear-gradient(90deg,transparent,var(--red),var(--holo),transparent); background-size:200% 100%; animation:kxSweep 8s linear infinite; }
+.brand-logo{ filter:drop-shadow(0 0 10px rgba(227,21,28,.45)); }
+.hero{ position:relative; isolation:isolate; }
+.hero::before{ content:""; position:absolute; inset:0; pointer-events:none; z-index:-1;
+  background:radial-gradient(600px 380px at 70% 40%, rgba(227,21,28,.18), transparent 70%),
+             radial-gradient(420px 300px at 20% 70%, rgba(95,212,255,.08), transparent 70%); }
+.hero h1{ text-shadow:0 0 40px rgba(227,21,28,.25); }
+.hero-media{ position:relative; }
+.hero-media::before{ content:""; position:absolute; inset:-1px; pointer-events:none; z-index:3; border-radius:inherit;
+  background:
+    linear-gradient(var(--red),var(--red)) top left/28px 2px no-repeat,
+    linear-gradient(var(--red),var(--red)) top left/2px 28px no-repeat,
+    linear-gradient(var(--holo),var(--holo)) top right/28px 2px no-repeat,
+    linear-gradient(var(--holo),var(--holo)) top right/2px 28px no-repeat,
+    linear-gradient(var(--holo),var(--holo)) bottom left/28px 2px no-repeat,
+    linear-gradient(var(--holo),var(--holo)) bottom left/2px 28px no-repeat,
+    linear-gradient(var(--red),var(--red)) bottom right/28px 2px no-repeat,
+    linear-gradient(var(--red),var(--red)) bottom right/2px 28px no-repeat;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.06), 0 30px 80px -30px var(--glow-red); }
+.hero-media::after{ content:""; position:absolute; inset:0; pointer-events:none; z-index:2; mix-blend-mode:screen; opacity:.55;
+  background:linear-gradient(180deg,transparent 0%,rgba(95,212,255,.0) 40%,rgba(95,212,255,.22) 50%,rgba(95,212,255,0) 60%,transparent 100%);
+  background-size:100% 300%; animation:kxScan 6s ease-in-out infinite; }
+.hero-badge{ box-shadow:0 0 0 1px rgba(95,212,255,.25), 0 0 24px rgba(95,212,255,.18); backdrop-filter:blur(8px); }
+.hero-number{ background:linear-gradient(120deg,#fff 0%,var(--holo) 40%,var(--holo-2) 60%,var(--red) 100%);
+  -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; filter:drop-shadow(0 0 18px rgba(95,212,255,.25)); }
+.proof-strip{ position:relative; }
+.proof-strip::before,.proof-strip::after{ content:""; position:absolute; left:0; right:0; height:1px; pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(227,21,28,.7),rgba(95,212,255,.6),transparent); }
+.proof-strip::before{ top:0 } .proof-strip::after{ bottom:0 }
+.section{ position:relative; }
+.section + .section::before{ content:""; position:absolute; top:0; left:50%; width:min(1160px,90%); height:1px; transform:translateX(-50%); pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.12),transparent); }
+.price-card,.tool-card,.review-card,.experience-card{ position:relative; isolation:isolate;
+  transition:transform .3s, box-shadow .3s, border-color .3s;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.05), 0 20px 50px -35px rgba(0,0,0,.9); }
+.price-card::before,.tool-card::before,.review-card::before,.experience-card::before{ content:""; position:absolute; inset:0; padding:1px; border-radius:inherit; pointer-events:none; z-index:1;
+  background:linear-gradient(135deg,rgba(227,21,28,.55),rgba(255,255,255,.04) 35%,rgba(255,255,255,.04) 65%,rgba(95,212,255,.45));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0); -webkit-mask-composite:xor; mask-composite:exclude; opacity:.6; transition:opacity .3s; }
+.price-card::after,.tool-card::after,.review-card::after,.experience-card::after{ content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none; z-index:1; opacity:0; transition:opacity .4s;
+  background:linear-gradient(115deg,transparent 30%,rgba(95,212,255,.10) 45%,rgba(185,140,255,.10) 52%,rgba(227,21,28,.08) 60%,transparent 75%); background-size:250% 100%; }
+.price-card:hover,.tool-card:hover,.review-card:hover,.experience-card:hover{ box-shadow:0 0 0 1px rgba(95,212,255,.15), 0 25px 60px -30px var(--glow-red); }
+.price-card:hover::before,.tool-card:hover::before,.review-card:hover::before,.experience-card:hover::before{ opacity:1 }
+.price-card:hover::after,.tool-card:hover::after,.review-card:hover::after,.experience-card:hover::after{ opacity:1; animation:kxHolo 1.6s ease forwards; }
+.price-card.featured{ box-shadow:0 0 0 1px rgba(227,21,28,.5), 0 0 60px -10px var(--glow-red), inset 0 1px 0 rgba(255,255,255,.08); }
+.button{ position:relative; overflow:hidden; box-shadow:0 10px 30px -12px var(--glow-red); }
+.button::after{ content:""; position:absolute; top:0; bottom:0; left:-60%; width:40%; pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent); transform:skewX(-20deg); transition:left .6s; }
+.button:hover::after{ left:120% }
+.button-ghost{ box-shadow:inset 0 0 0 1px rgba(95,212,255,.15); }
+.final-cta{ position:relative; isolation:isolate; }
+.final-cta::before{ content:""; position:absolute; inset:0; pointer-events:none; z-index:-1;
+  background:radial-gradient(700px 260px at 50% 50%, rgba(227,21,28,.22), transparent 70%),
+             repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 1px,transparent 1px 60px); }
+footer{ position:relative; }
+footer::before{ content:""; position:absolute; top:0; left:0; right:0; height:1px; pointer-events:none;
+  background:linear-gradient(90deg,transparent,var(--red),transparent); box-shadow:0 0 20px var(--red); }
+@keyframes kxSweep{ to{ background-position:-200% 0 } }
+@keyframes kxScan{ 0%,100%{ background-position:0 100% } 50%{ background-position:0 0 } }
+@keyframes kxHolo{ from{ background-position:100% 0 } to{ background-position:-50% 0 } }
+@media (prefers-reduced-motion:reduce){ .topbar::after,.hero-media::after,.price-card::after,.tool-card::after,.review-card::after,.experience-card::after{ animation:none } }
 </style>
 </head>
 <body>
@@ -458,7 +514,7 @@ html{background:#0a0a0b}
                 <span class="section-kicker">Una compra informada</span>
                 <h2>No compres a ciegas.</h2>
               </div>
-              <p>Un vehículo se puede ver impecable y aun así ocultar fallas costosas. La revisión precompra combina experiencia mecánica, revisión visual y diagnóstico electrónico para entregarte una evaluación objetiva antes de pagar.</p>
+              <p>Un vehículo puede verse impecable y aun así ocultar fallas costosas. La revisión precompra combina experiencia mecánica, revisión visual y diagnóstico electrónico para entregarte una evaluación objetiva antes de pagar.</p>
             </div>
 
             <div class="signal-panel">
@@ -568,7 +624,7 @@ html{background:#0a0a0b}
             <div class="profile-copy">
               <span class="section-kicker">Respaldo profesional</span>
               <h2>Tu vehículo, revisado por un especialista.</h2>
-              <p>Soy Sebastian <strong>Ingeniero en Mecánica Automotriz y Autotrónica</strong>, con aproximadamente 12 años de experiencia en el rubro automotriz.</p>
+              <p>Soy <strong>Técnico e Ingeniero en Mecánica Automotriz y Autotrónica</strong>, con aproximadamente 12 años de experiencia en el rubro automotriz.</p>
               <p>Me especializo en diagnóstico electrónico mediante escáner multimarca, revisión de códigos de falla (DTC), evaluación de sistemas eléctricos y electrónicos, mantención preventiva y correctiva, y revisión de vehículos usados para precompra.</p>
               <p>Mi objetivo es entregar un servicio profesional, transparente y confiable, con información técnica clara que te permita tomar una decisión informada.</p>
               <div class="profile-points">
@@ -605,12 +661,11 @@ html{background:#0a0a0b}
             <div>
               <span class="section-kicker light">¿Vas a comprar un vehículo?</span>
               <h2>Decide con información,<br>no con suposiciones.</h2>
-              <p>Agenda tu inspección precompra de auto y motos en Puerto Montt y alrededores.</p>
+              <p>Agenda tu inspección precompra en Puerto Montt y alrededores.</p>
             </div>
             <div class="final-actions">
               <a class="button button-light" href="https://wa.me/56951086174?text=Hola%2C%20quiero%20agendar%20una%20inspecci%C3%B3n%20pre-compra" target="_blank" rel="noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 5.4 16A8.5 8.5 0 1 1 9 20Z" /><path d="M9 8c.4 3 2 4.6 5 5" /></svg> Agendar por WhatsApp</a>
               <a class="phone-link" href="tel:+56951086174"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-4-2-2 2c-3.8-1.6-6.4-4.2-8-8l2-2Z" /></svg> +56 9 5108 6174</a>
-              <span class="social-links on-red"><a href="https://www.facebook.com/kayser.vass/" target="_blank" rel="noopener" aria-label="Facebook de Servicio Técnico Kayser" title="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="https://www.instagram.com/kayservass_pm" target="_blank" rel="noopener" aria-label="Instagram de Servicio Técnico Kayser" title="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a></span>
             </div>
           </div>
         </section>
@@ -623,7 +678,7 @@ html{background:#0a0a0b}
             <div><strong>Inspección Pre-Compra</strong> <small>Vehículos y motos · Puerto Montt</small></div>
           </div>
           <div><small>ATENCIÓN</small><p>Puerto Montt, Puerto Varas, Alerce, Llanquihue, Frutillar y Calbuco<br>Previa coordinación</p></div>
-          <div><small>CONTACTO</small><p><a href="tel:+56951086174">+56 9 5108 6174</a><br><a href="https://wa.me/56951086174?text=Hola%2C%20quiero%20consultar%20por%20una%20inspecci%C3%B3n%20pre-compra" target="_blank" rel="noreferrer">WhatsApp directo</a><br><span class="social-links"><a href="https://www.facebook.com/kayser.vass/" target="_blank" rel="noopener" aria-label="Facebook de Servicio Técnico Kayser" title="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="https://www.instagram.com/kayservass_pm" target="_blank" rel="noopener" aria-label="Instagram de Servicio Técnico Kayser" title="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a></span></p></div>
+          <div><small>CONTACTO</small><p><a href="tel:+56951086174">+56 9 5108 6174</a><br><a href="https://wa.me/56951086174?text=Hola%2C%20quiero%20consultar%20por%20una%20inspecci%C3%B3n%20pre-compra" target="_blank" rel="noreferrer">WhatsApp directo</a><br><a href="https://www.instagram.com/kayservass_pm" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/kayser.vass/" target="_blank" rel="noopener">Facebook</a></p></div>
         </div>
         <div class="container footer-bottom" data-nosnippet>© 2026 Servicio Técnico Kayser · Inspección Pre-Compra Puerto Montt. Servicio técnico profesional.</div>
       </footer>
