@@ -41,7 +41,16 @@
   "sameAs": [
     "https://www.facebook.com/kayser.vass/",
     "https://www.instagram.com/kayservass_pm"
-  ]
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Inspección pre-compra en Puerto Montt",
+    "itemListElement": [
+      {"@type":"Offer","priceCurrency":"CLP","price":"30000","itemOffered":{"@type":"Service","name":"Inspección pre-compra de autos y SUV","description":"Revisión mecánica, visual y eléctrica en terreno, con diagnóstico electrónico e informe de resultados."}},
+      {"@type":"Offer","priceCurrency":"CLP","price":"40000","itemOffered":{"@type":"Service","name":"Inspección pre-compra de camionetas","description":"Incluye revisión del sistema de tracción, diagnóstico electrónico e informe de resultados."}},
+      {"@type":"Offer","priceCurrency":"CLP","price":"45000","itemOffered":{"@type":"Service","name":"Inspección pre-compra de motocicletas","description":"Diagnóstico electrónico específico para motos con escáner Thinkcar e informe de resultados."}}
+    ]
+  }
 }
 </script>
 
@@ -267,6 +276,12 @@
 .section-kicker.light { color: rgba(255,255,255,.72); }
 .final-cta h2 { margin: 9px 0 18px; }
 .final-cta p { margin: 0; opacity: .88; }
+.social-links { display: inline-flex; gap: 10px; margin-top: 12px; }
+.social-links a { width: 42px; height: 42px; display: grid; place-items: center; color: var(--white); border: 1px solid #3b3b40; transition: .2s; }
+.social-links a:hover { background: var(--red); border-color: var(--red); }
+.social-links.on-red { display: flex; justify-content: center; margin-top: 4px; }
+.social-links.on-red a { border-color: rgba(255,255,255,.55); }
+.social-links.on-red a:hover { background: var(--white); color: var(--red); border-color: var(--white); }
 .final-actions { display: flex; flex-direction: column; align-items: stretch; gap: 14px; min-width: 280px; }
 .button-light { background: white; color: #111; border-color: white; }
 .button-light:hover { background: #111; color: white; border-color: #111; }
@@ -595,6 +610,7 @@ html{background:#0a0a0b}
             <div class="final-actions">
               <a class="button button-light" href="https://wa.me/56951086174?text=Hola%2C%20quiero%20agendar%20una%20inspecci%C3%B3n%20pre-compra" target="_blank" rel="noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 5.4 16A8.5 8.5 0 1 1 9 20Z" /><path d="M9 8c.4 3 2 4.6 5 5" /></svg> Agendar por WhatsApp</a>
               <a class="phone-link" href="tel:+56951086174"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-4-2-2 2c-3.8-1.6-6.4-4.2-8-8l2-2Z" /></svg> +56 9 5108 6174</a>
+              <span class="social-links on-red"><a href="https://www.facebook.com/kayser.vass/" target="_blank" rel="noopener" aria-label="Facebook de Servicio Técnico Kayser" title="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="https://www.instagram.com/kayservass_pm" target="_blank" rel="noopener" aria-label="Instagram de Servicio Técnico Kayser" title="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a></span>
             </div>
           </div>
         </section>
@@ -607,7 +623,7 @@ html{background:#0a0a0b}
             <div><strong>Inspección Pre-Compra</strong> <small>Vehículos y motos · Puerto Montt</small></div>
           </div>
           <div><small>ATENCIÓN</small><p>Puerto Montt, Puerto Varas, Alerce, Llanquihue, Frutillar y Calbuco<br>Previa coordinación</p></div>
-          <div><small>CONTACTO</small><p><a href="tel:+56951086174">+56 9 5108 6174</a><br><a href="https://wa.me/56951086174?text=Hola%2C%20quiero%20consultar%20por%20una%20inspecci%C3%B3n%20pre-compra" target="_blank" rel="noreferrer">WhatsApp directo</a><br><a href="https://www.instagram.com/kayservass_pm" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/kayser.vass/" target="_blank" rel="noopener">Facebook</a></p></div>
+          <div><small>CONTACTO</small><p><a href="tel:+56951086174">+56 9 5108 6174</a><br><a href="https://wa.me/56951086174?text=Hola%2C%20quiero%20consultar%20por%20una%20inspecci%C3%B3n%20pre-compra" target="_blank" rel="noreferrer">WhatsApp directo</a><br><span class="social-links"><a href="https://www.facebook.com/kayser.vass/" target="_blank" rel="noopener" aria-label="Facebook de Servicio Técnico Kayser" title="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="https://www.instagram.com/kayservass_pm" target="_blank" rel="noopener" aria-label="Instagram de Servicio Técnico Kayser" title="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a></span></p></div>
         </div>
         <div class="container footer-bottom" data-nosnippet>© 2026 Servicio Técnico Kayser · Inspección Pre-Compra Puerto Montt. Servicio técnico profesional.</div>
       </footer>
