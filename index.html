@@ -6,9 +6,10 @@
 <title>Inspección Pre-Compra de Autos y Motos en Puerto Montt | Servicio Técnico Kayser</title>
 <meta name="description" content="Inspecciones precompra de autos y motos en Puerto Montt y alrededores a cargo de un Ingeniero en Mecánica Automotriz y Autotrónica. Autos y SUV $30.000, camionetas $40.000." />
 <link rel="canonical" href="https://serviciotecnicokayser.cl/" />
-<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
-<link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="icon" type="image/x-icon" href="favicon.ico" sizes="16x16 32x32" />
+<link rel="shortcut icon" href="favicon.ico" />
+<link rel="icon" type="image/png" sizes="192x192" href="favicon.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
 <meta property="og:site_name" content="Servicio Técnico Kayser" />
 <meta property="og:title" content="Inspección Pre-Compra de Autos y Motos en Puerto Montt" />
 <meta property="og:description" content="Inspecciones precompra de autos y motos en Puerto Montt y alrededores a cargo de un Ingeniero en Mecánica Automotriz y Autotrónica. Autos y SUV $30.000, camionetas $40.000." />
@@ -153,7 +154,6 @@
 .hero-badge small { color: var(--red); font-size: .65rem; letter-spacing: .12em; font-weight: 700; }
 .hero-badge strong { font-family: 'Barlow Condensed'; font-size: 1.25rem; margin-top: 3px; }
 .pulse { width: 9px; height: 9px; flex: 0 0 auto; border-radius: 50%; background: #43d16b; box-shadow: 0 0 0 6px rgba(67,209,107,.12); }
-.hero-number { position: absolute; right: 35px; top: 25px; font-family: 'Barlow Condensed'; font-size: 6rem; font-weight: 800; color: rgba(255,255,255,.08); }
 
 .proof-strip { background: var(--red); }
 .proof-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
@@ -403,8 +403,6 @@ body::after{ content:""; position:fixed; inset:0; pointer-events:none; z-index:1
   background:linear-gradient(180deg,transparent 0%,rgba(95,212,255,.0) 40%,rgba(95,212,255,.22) 50%,rgba(95,212,255,0) 60%,transparent 100%);
   background-size:100% 300%; animation:kxScan 6s ease-in-out infinite; }
 .hero-badge{ box-shadow:0 0 0 1px rgba(95,212,255,.25), 0 0 24px rgba(95,212,255,.18); backdrop-filter:blur(8px); }
-.hero-number{ background:linear-gradient(120deg,#fff 0%,var(--holo) 40%,var(--holo-2) 60%,var(--red) 100%);
-  -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; filter:drop-shadow(0 0 18px rgba(95,212,255,.25)); }
 .proof-strip{ position:relative; }
 .proof-strip::before,.proof-strip::after{ content:""; position:absolute; left:0; right:0; height:1px; pointer-events:none;
   background:linear-gradient(90deg,transparent,rgba(227,21,28,.7),rgba(95,212,255,.6),transparent); }
@@ -441,6 +439,31 @@ footer::before{ content:""; position:absolute; top:0; left:0; right:0; height:1p
 @keyframes kxHolo{ from{ background-position:100% 0 } to{ background-position:-50% 0 } }
 @media (prefers-reduced-motion:reduce){ .topbar::after,.hero-media::after,.price-card::after,.tool-card::after,.review-card::after,.experience-card::after{ animation:none } }
 .social-link{display:inline-flex;align-items:center;gap:6px;vertical-align:middle;transition:color .2s}.social-link:hover{color:var(--white)}.social-ico{color:var(--red);filter:drop-shadow(0 0 6px rgba(227,21,28,.5))}
+
+/* ===== Tema llamativo extra ===== */
+.hero h1 em{ font-style:italic; background:linear-gradient(90deg,var(--red),#ff4d52,var(--red)); background-size:200% 100%;
+  -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; animation:kxShine 5s linear infinite;
+  filter:drop-shadow(0 0 18px rgba(227,21,28,.45)); }
+.section-kicker{ text-shadow:0 0 14px rgba(227,21,28,.55); letter-spacing:.14em; }
+.section h2{ position:relative; }
+.section h2::after{ content:""; display:block; width:64px; height:3px; margin-top:14px; background:linear-gradient(90deg,var(--red),transparent);
+  box-shadow:0 0 14px var(--red); }
+.final-cta h2::after{ margin-inline:auto; }
+.eyebrow span{ box-shadow:0 0 0 0 rgba(227,21,28,.7); animation:kxPing 2s infinite; }
+.pulse{ animation:kxPingG 2s infinite; }
+.proof-strip{ background:linear-gradient(100deg,var(--red-dark),var(--red) 40%,#ff2a31 60%,var(--red-dark)); background-size:200% 100%; animation:kxShine 10s linear infinite; }
+.proof-grid strong{ text-shadow:0 2px 12px rgba(0,0,0,.35); }
+.review-card:hover,.tool-card:hover,.price-card:hover,.experience-card:hover{ transform:translateY(-6px); }
+.review-index{ color:var(--red); text-shadow:0 0 10px rgba(227,21,28,.5); }
+.check-round{ box-shadow:0 0 16px rgba(227,21,28,.45); }
+.price-card.featured{ animation:kxGlow 3s ease-in-out infinite; }
+.floating-whatsapp{ animation:kxPing 2.4s infinite; }
+.button:not(.button-ghost){ background:linear-gradient(135deg,#ff2a31,var(--red) 50%,var(--red-dark)); }
+@keyframes kxShine{ to{ background-position:-200% 0 } }
+@keyframes kxPing{ 0%{ box-shadow:0 0 0 0 rgba(227,21,28,.6) } 70%{ box-shadow:0 0 0 14px rgba(227,21,28,0) } 100%{ box-shadow:0 0 0 0 rgba(227,21,28,0) } }
+@keyframes kxPingG{ 0%{ box-shadow:0 0 0 0 rgba(67,209,107,.6) } 70%{ box-shadow:0 0 0 10px rgba(67,209,107,0) } 100%{ box-shadow:0 0 0 0 rgba(67,209,107,0) } }
+@keyframes kxGlow{ 0%,100%{ box-shadow:0 0 0 1px rgba(227,21,28,.5), 0 0 40px -10px rgba(227,21,28,.5) } 50%{ box-shadow:0 0 0 1px rgba(227,21,28,.9), 0 0 70px -5px rgba(227,21,28,.75) } }
+@media (prefers-reduced-motion:reduce){ .hero h1 em,.eyebrow span,.pulse,.proof-strip,.price-card.featured,.floating-whatsapp{ animation:none } }
 </style>
 </head>
 <body>
@@ -494,7 +517,6 @@ footer::before{ content:""; position:absolute; top:0; left:0; right:0; height:1p
                 <span class="pulse"></span>
                 <div><small>DIAGNÓSTICO EN TERRENO</small><strong>Información real antes de comprar</strong></div>
               </div>
-              <div class="hero-number">01</div>
             </div>
           </div>
         </section>
