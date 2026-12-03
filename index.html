@@ -751,6 +751,161 @@ footer::before{ content:""; position:absolute; top:0; left:0; right:0; height:1p
   src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCX0wRAOlXQPBXSV8K3SbnMrgDpg2e0rDc&callback=initMapaCobertura&loading=async&language=es&region=CL">
 </script>
 
+        <!-- RESEÑAS DE GOOGLE (Places API). Se muestra sola cuando Google devuelve reseñas; si algo falla, queda oculta. -->
+        <section class="section kr-resenas" id="resenas" aria-labelledby="kr-resenas-titulo" hidden>
+          <div class="container">
+            <div class="kr-head">
+              <div>
+                <span class="section-kicker">Opiniones de clientes</span>
+                <h2 id="kr-resenas-titulo">Lo que dicen mis clientes</h2>
+              </div>
+              <div class="kr-resumen" id="kr-resumen"></div>
+            </div>
+            <ul class="kr-grid" id="kr-lista"></ul>
+            <div class="kr-pie">
+              <a class="kr-boton" id="kr-boton-google" href="#" target="_blank" rel="noopener" hidden>Ver todas las reseñas en Google</a>
+              <span class="kr-atribucion">Reseñas de Google Maps</span>
+            </div>
+          </div>
+        </section>
+
+<style>
+  .kr-resenas[hidden] { display: none; }
+  .kr-head { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 24px; margin-bottom: 36px; }
+  .kr-head h2 { font-size: clamp(2.8rem, 5vw, 4.4rem); text-transform: uppercase; letter-spacing: -.025em; margin: 8px 0 0; }
+  .kr-resumen { display: flex; align-items: center; gap: 12px; color: var(--muted); }
+  .kr-nota { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 3rem; line-height: 1; color: var(--text); }
+  .kr-estrellas { color: #f5b50a; letter-spacing: 2px; }
+  .kr-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); margin: 0 0 32px; padding: 0; list-style: none; }
+  .kr-resena { background: var(--surface); border: 1px solid var(--line); padding: 26px 24px; display: flex; flex-direction: column; gap: 16px; margin: 0; height: 100%; }
+  .kr-texto { margin: 0; line-height: 1.65; color: #d9d9dd; flex: 1; display: -webkit-box; -webkit-line-clamp: 8; -webkit-box-orient: vertical; overflow: hidden; }
+  .kr-autor { display: flex; align-items: center; gap: 12px; font-size: .9rem; color: var(--muted); }
+  .kr-autor img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; background: var(--line); flex: 0 0 auto; }
+  .kr-autor a, .kr-autor strong { color: var(--text); font-weight: 600; display: block; }
+  .kr-autor a:hover { text-decoration: underline; }
+  .kr-pie { display: flex; align-items: center; flex-wrap: wrap; gap: 18px; }
+  .kr-boton { display: inline-block; padding: 14px 24px; border: 1px solid var(--red); color: var(--text); font-weight: 700; }
+  .kr-boton:hover { background: var(--red); }
+  .kr-atribucion { color: var(--muted); font-size: .85rem; }
+  @media (max-width: 640px) {
+    .kr-head h2 { font-size: clamp(2.1rem, 10.5vw, 2.8rem); overflow-wrap: break-word; }
+  }
+</style>
+
+<script>
+  // Pega aquí el Place ID de tu ficha de Google (empieza con ChIJ...). Mientras diga TU_PLACE_ID, la sección permanece oculta.
+  var KR_PLACE_ID = "ChIJzcy16SU7GJYRyTLFNdkMpzQ";
+
+  function krEstrellas(n) {
+    var llenas = Math.max(0, Math.min(5, Math.round(n)));
+    return "★".repeat(llenas) + "☆".repeat(5 - llenas);
+  }
+  function krEsHttps(url) { return typeof url === "string" && url.indexOf("https://") === 0; }
+
+  async function krCargarResenas() {
+    var seccion = document.getElementById("resenas");
+    var lista = document.getElementById("kr-lista");
+    var resumen = document.getElementById("kr-resumen");
+    var boton = document.getElementById("kr-boton-google");
+
+    try {
+      var lib = await google.maps.importLibrary("places");
+      var place = new lib.Place({ id: KR_PLACE_ID });
+      await place.fetchFields({ fields: ["rating", "userRatingCount", "reviews", "googleMapsURI"] });
+
+      var reseñas = place.reviews || [];
+      if (!reseñas.length) return;
+
+      if (place.rating) {
+        var nota = document.createElement("span");
+        nota.className = "kr-nota";
+        nota.textContent = place.rating.toFixed(1).replace(".", ",");
+        var est = document.createElement("span");
+        est.className = "kr-estrellas";
+        est.setAttribute("aria-hidden", "true");
+        est.textContent = krEstrellas(place.rating);
+        var total = document.createElement("span");
+        total.textContent = place.userRatingCount ? place.userRatingCount + " reseñas en Google" : "en Google";
+        resumen.replaceChildren(nota, est, total);
+      }
+
+      lista.replaceChildren();
+      reseñas.forEach(function (r) {
+        var li = document.createElement("li");
+        var fig = document.createElement("figure");
+        fig.className = "kr-resena";
+
+        var e = document.createElement("div");
+        e.className = "kr-estrellas";
+        e.setAttribute("role", "img");
+        e.setAttribute("aria-label", r.rating + " de 5 estrellas");
+        e.textContent = krEstrellas(r.rating);
+
+        var texto = document.createElement("blockquote");
+        texto.className = "kr-texto";
+        texto.textContent = r.text || "";
+
+        var autor = document.createElement("figcaption");
+        autor.className = "kr-autor";
+        var a = r.authorAttribution || {};
+        if (krEsHttps(a.photoURI)) {
+          var foto = document.createElement("img");
+          foto.src = a.photoURI;
+          foto.alt = "";
+          foto.loading = "lazy";
+          foto.referrerPolicy = "no-referrer";
+          autor.appendChild(foto);
+        }
+        var datos = document.createElement("div");
+        var nombre;
+        if (krEsHttps(a.uri)) {
+          nombre = document.createElement("a");
+          nombre.href = a.uri;
+          nombre.target = "_blank";
+          nombre.rel = "noopener";
+        } else {
+          nombre = document.createElement("strong");
+        }
+        nombre.textContent = a.displayName || "Cliente de Google";
+        datos.appendChild(nombre);
+        if (r.relativePublishTimeDescription) {
+          var cuando = document.createElement("span");
+          cuando.textContent = r.relativePublishTimeDescription;
+          datos.appendChild(cuando);
+        }
+        autor.appendChild(datos);
+
+        fig.append(e, texto, autor);
+        li.appendChild(fig);
+        lista.appendChild(li);
+      });
+
+      if (krEsHttps(place.googleMapsURI)) {
+        boton.href = place.googleMapsURI;
+        boton.hidden = false;
+      }
+      seccion.hidden = false;
+    } catch (error) {
+      // Los clientes no ven errores: la sección simplemente no aparece.
+      console.error("No se pudieron cargar las reseñas de Google:", error);
+    }
+  }
+
+  // Reutiliza la API de Maps que ya carga tu mapa de cobertura (no se carga dos veces).
+  window.addEventListener("load", function () {
+    if (KR_PLACE_ID === "TU_PLACE_ID") return;
+    var intentos = 0;
+    var espera = setInterval(function () {
+      if (window.google && google.maps && google.maps.importLibrary) {
+        clearInterval(espera);
+        krCargarResenas();
+      } else if (++intentos > 50) {
+        clearInterval(espera);
+      }
+    }, 200);
+  });
+</script>
+
         <section class="section faq-section" id="preguntas">
           <div class="container faq-layout">
             <div class="faq-intro">
