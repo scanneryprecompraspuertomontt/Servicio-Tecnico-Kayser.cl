@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Servicios de Inspección Pre Compra en Puerto Montt</title>
-<meta name="description" content="Elige tu tipo de vehículo. Autos y SUV $40.000, Inspección completa en terreno ; Camionetas $45.000. Incluye revisión de tracción ; Motocicletas. $30.000" />
+<title>Servicios de Mecánica, Escáner e Inspección en Puerto Montt</title>
+<meta name="description" content="Servicios en Puerto Montt: inspección pre compra, escáner automotriz, escáner de motos y camiones, diagnóstico, mecánica automotriz, mecánica de motos y fuera de borda." />
 <link rel="canonical" href="https://serviciotecnicokayser.cl/servicios/" />
 <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="16x16 32x32" />
 <link rel="shortcut icon" href="/favicon.ico" />
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <meta property="og:site_name" content="Servicio Técnico Kayser" />
-<meta property="og:title" content="Servicios de Inspección Pre Compra en Puerto Montt" />
-<meta property="og:description" content="Elige tu tipo de vehículo. Autos y SUV $40.000, Inspección completa en terreno ; Camionetas $45.000. Incluye revisión de tracción ; Motocicletas. $30.000" />
+<meta property="og:title" content="Servicios de Mecánica, Escáner e Inspección en Puerto Montt" />
+<meta property="og:description" content="Servicios en Puerto Montt: inspección pre compra, escáner automotriz, escáner de motos y camiones, diagnóstico, mecánica automotriz, mecánica de motos y fuera de borda." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://serviciotecnicokayser.cl/servicios/" />
 <meta property="og:image" content="https://serviciotecnicokayser.cl/img/og.jpg" />
@@ -23,20 +23,19 @@
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://serviciotecnicokayser.cl/" },
-    { "@type": "ListItem", "position": 2, "name": "Servicios", "item": "https://serviciotecnicokayser.cl/servicios/" }
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://serviciotecnicokayser.cl/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Servicios",
+      "item": "https://serviciotecnicokayser.cl/servicios/"
+    }
   ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "serviceType": "Inspección pre compra de vehículos",
-  "name": "Inspección Pre Compra de Autos y Motos en Puerto Montt",
-  "provider": { "@type": "AutomotiveBusiness", "name": "Servicio Técnico Kayser", "url": "https://serviciotecnicokayser.cl/", "telephone": "+56951086174" },
-  "areaServed": { "@type": "City", "name": "Puerto Montt" },
-  "url": "https://serviciotecnicokayser.cl/servicios/"
 }
 </script>
 <meta name="theme-color" content="#0a0a0b" />
@@ -488,11 +487,19 @@ footer::before{ content:""; position:absolute; top:0; left:0; right:0; height:1p
   .reviews-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; padding-bottom: 10px; }
   .review-g { flex: 0 0 82%; scroll-snap-align: start; }
 }
+</style><style>
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px;margin-top:40px}
+.svc-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:28px;color:inherit;transition:border-color .2s,transform .2s}
+.svc-card:hover{border-color:var(--red);transform:translateY(-3px)}
+.svc-card h3{font-size:1.5rem;margin-bottom:10px}
+.svc-card p{color:#c0c0c6;margin-bottom:14px}
+.svc-card span{color:var(--red);font-weight:700}
+.crumbs a:hover{text-decoration:underline}
 </style>
 </head>
 <body>
 <div class="site-shell">
-      <header class="topbar">
+<header class="topbar">
         <div class="container nav-wrap" data-nosnippet>
           <a class="brand" href="/" aria-label="Inicio">
             <img class="brand-logo" src="/img/logo.webp" alt="Logo Servicio Técnico Kayser" width="46" height="46" />
@@ -501,11 +508,6 @@ footer::before{ content:""; position:absolute; top:0; left:0; right:0; height:1p
           <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
             <a href="/">Inicio</a>
             <a href="/servicios/" aria-current="page">Servicios</a>
-            <a href="/servicios/#valores">Valores</a>
-            <a href="/servicios/#herramientas">Equipamiento</a>
-            <a href="/#experiencia">Experiencia</a>
-            <a href="/#cobertura">Cobertura</a>
-            <a href="/servicios/#preguntas">Preguntas</a>
           </nav>
           <a class="button button-small nav-cta" href="https://wa.me/56951086174?text=Hola%2C%20quiero%20consultar%20por%20una%20inspecci%C3%B3n%20pre%20compra" target="_blank" rel="noreferrer">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 5.4 16A8.5 8.5 0 1 1 9 20Z" /><path d="M9 8c.4 3 2 4.6 5 5" /></svg> Agendar
@@ -521,167 +523,38 @@ footer::before{ content:""; position:absolute; top:0; left:0; right:0; height:1p
           <div class="hero-grid" aria-hidden="true"></div>
           <div class="container" style="padding:72px 0 64px;position:relative">
             <div class="hero-copy">
-              <nav aria-label="Ruta de navegación" style="margin-bottom:18px;font-size:.9rem;color:#c0c0c6"><a href="/" style="color:#c0c0c6">Inicio</a> › <span>Servicios</span></nav>
+              <nav class="crumbs" aria-label="Ruta de navegación" style="margin-bottom:18px;font-size:.9rem;color:#c0c0c6"><a href="/" style="color:#c0c0c6">Inicio</a> › <span>Servicios</span></nav>
               <div class="eyebrow"><span></span> Servicios </div>
-              <h1>Servicios de inspección <em>pre compra</em> en Puerto Montt</h1>
-              <p class="hero-lead">Inspección completa en terreno para autos, SUV, camionetas y motocicletas, a cargo de un Ingeniero en Mecánica Automotriz y Autotrónica. Revisamos motor, transmisión, frenos, suspensión, dirección, neumáticos y escáner de fallas antes de que compres.</p>
+              <h1>Servicios <em>automotrices</em> en Puerto Montt</h1>
+              <p class="hero-lead">Inspección, escáner, diagnóstico y mecánica para autos, motos, camiones y motores fuera de borda, a cargo de un Ingeniero en Mecánica Automotriz y Autotrónica.</p>
               <div class="hero-actions">
-                <a class="button" href="https://wa.me/56951086174?text=Hola%2C%20quiero%20agendar%20una%20inspecci%C3%B3n%20pre%20compra" target="_blank" rel="noreferrer">Agendar por WhatsApp</a>
-                <a class="button button-ghost" href="#valores">Ver valores</a>
+                <a class="button" href="https://wa.me/56951086174?text=Hola%2C%20quiero%20consultar%20por%20sus%20servicios" target="_blank" rel="noreferrer">Consultar por WhatsApp</a>
+                <a class="button button-ghost" href="#g0">Ver servicios</a>
               </div>
             </div>
           </div>
         </section>
 
-        <section class="section intro-section" id="servicio">
-          <div class="container">
-            <div class="split-heading">
-              <div>
-                <span class="section-kicker">Una compra informada</span>
-                <h2>No compres sin revisar con un experto.</h2>
-              </div>
-              <p>Un vehículo se puede ver impecable y aun así ocultar fallas costosas. La inspección pre compra automotriz combina la mecánica automotriz con revisión visual y diagnóstico electrónico para entregarte una visión objetiva antes de pagar.</p>
-            </div>
+<section class="section" id="g0"><div class="container"><span class="section-kicker">Inspección pre compra</span><h2>Inspección pre compra</h2><div class="svc-grid"><a class="svc-card" href="/servicios/inspeccion-pre-compra-autos/"><h3>Inspección pre compra de autos</h3><p>Revisión completa de autos, SUV y camionetas antes de comprar.</p><span>Ver servicio →</span></a><a class="svc-card" href="/servicios/inspeccion-pre-compra-motos/"><h3>Inspección pre compra de motos</h3><p>Revisión de motocicletas antes de comprar. Valor $30.000.</p><span>Ver servicio →</span></a></div></div></section>
+<section class="section" id="g1"><div class="container"><span class="section-kicker">Escáner</span><h2>Escáner</h2><div class="svc-grid"><a class="svc-card" href="/servicios/escaner-automotriz/"><h3>Escáner automotriz</h3><p>Lectura de códigos de falla y módulos con escáner multimarca.</p><span>Ver servicio →</span></a><a class="svc-card" href="/servicios/escaner-motos/"><h3>Escáner para motos</h3><p>Diagnóstico electrónico para motocicletas compatibles.</p><span>Ver servicio →</span></a><a class="svc-card" href="/servicios/escaner-camiones/"><h3>Escáner para camiones</h3><p>Lectura de códigos de falla en camiones compatibles.</p><span>Ver servicio →</span></a></div></div></section>
+<section class="section" id="g2"><div class="container"><span class="section-kicker">Diagnóstico y mecánica</span><h2>Diagnóstico y mecánica</h2><div class="svc-grid"><a class="svc-card" href="/servicios/diagnostico-automotriz/"><h3>Diagnóstico automotriz</h3><p>Encontramos el origen de fallas mecánicas y electrónicas.</p><span>Ver servicio →</span></a><a class="svc-card" href="/servicios/mecanica-automotriz/"><h3>Mecánica automotriz</h3><p>Mantención preventiva y correctiva para autos, SUV y camionetas.</p><span>Ver servicio →</span></a><a class="svc-card" href="/servicios/mecanica-motos/"><h3>Mecánica de motos</h3><p>Revisión mecánica y diagnóstico electrónico para motocicletas.</p><span>Ver servicio →</span></a><a class="svc-card" href="/servicios/mecanica-motores-fuera-de-borda/"><h3>Motores fuera de borda</h3><p>Diagnóstico y mecánica para motores fuera de borda.</p><span>Ver servicio →</span></a></div></div></section>
 
-            <div class="signal-panel">
-              <div class="signal-title">
-                <span class="icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z" /><circle cx="12" cy="12" r="2.5" /></svg></span>
-                <div><small>¿CUÁNDO LO NECESITAS?</small><h3>Si estás por comprar un auto usado</h3></div>
-              </div>
-              <ul>
-                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Quieres confirmar si el estado coincide con lo ofrecido.</li>
-                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Necesitas detectar gastos o reparaciones próximas.</li>
-                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Buscas argumentos técnicos para negociar el precio.</li>
-                <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Prefieres decidir con datos y no solo con apariencia.</li>
-              </ul>
-            </div>
-
-            <div class="review-heading">
-              <div><span class="section-kicker">Inspección general</span><h2>¿Qué incluye?</h2></div>
-              <p>Cada punto se revisa según el tipo de vehículo y sus sistemas disponibles.</p>
-            </div>
-            <div class="review-grid">
-              <article class="review-card"><span class="review-index">01</span><span class="check-round"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg></span><h3>Motor y fluidos</h3><p>Fugas, ruidos, temperatura, niveles y funcionamiento general.</p></article>
-<article class="review-card"><span class="review-index">02</span><span class="check-round"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg></span><h3>Transmisión y tracción</h3><p>Caja de cambios, embrague, diferencial, cardán y sistema 4x4.</p></article>
-<article class="review-card"><span class="review-index">03</span><span class="check-round"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg></span><h3>Frenos y suspensión</h3><p>Discos, pastillas, amortiguadores, bujes, rótulas y bandejas.</p></article>
-<article class="review-card"><span class="review-index">04</span><span class="check-round"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg></span><h3>Dirección y neumáticos</h3><p>Holguras, asistencia, desgaste y estado general de neumáticos.</p></article>
-<article class="review-card"><span class="review-index">05</span><span class="check-round"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg></span><h3>Escáner actualizado</h3><p>Lectura de módulos, códigos DTC, parámetros y testigos del tablero.</p></article>
-<article class="review-card"><span class="review-index">06</span><span class="check-round"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg></span><h3>Carrocería y pintura</h3><p>Indicios de choque, repintado, alineación de paneles y estructura visible.</p></article>
-<article class="review-card"><span class="review-index">07</span><span class="check-round"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg></span><h3>Sistema eléctrico con tester</h3><p>Batería, carga, luces, accesorios y componentes eléctricos.</p></article>
-<article class="review-card"><span class="review-index">08</span><span class="check-round"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg></span><h3>Habitáculo y seguridad</h3><p>Airbags, ABS, climatización, controles y equipamiento interior.</p></article>
-            </div>
-          </div>
-        </section>
-
-
-        <section class="section pricing-section" id="valores">
-          <div class="container">
-            <div class="center-heading">
-              <span class="section-kicker">Valores del servicio</span>
-              <h2>Elige tu tipo de vehículo</h2>
-              <p>Los valores para los servicios de inspección pre compra de vehículos se mantienen dentro de Puerto Montt, fuera de la ciudad se agregan valores adicionales por concepto de traslado.</p>
-            </div>
-            <div class="price-grid">
-              <article class="price-card"><span class="price-icon"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 11 1.5-4h11l1.5 4" /><path d="M3 11h18v6H3z" /><path d="M5 17v2M19 17v2" /><circle cx="7" cy="14" r="1" /><circle cx="17" cy="14" r="1" /></svg></span><h3>Autos y SUV</h3><div class="price">$40.000</div><p>Inspección completa en terreno</p><ul><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Evaluación mecánica y visual</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Escáner profesional</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Informe de resultados</li></ul><a href="https://wa.me/56951086174?text=Hola%2C%20quiero%20agendar%20una%20inspecci%C3%B3n%20pre%20compra%20para%20Autos%20y%20SUV%20(%2440.000)" target="_blank" rel="noreferrer">Agendar inspección <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a></article>
-<article class="price-card"><span class="price-icon"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 11 1.5-4h11l1.5 4" /><path d="M3 11h18v6H3z" /><path d="M5 17v2M19 17v2" /><circle cx="7" cy="14" r="1" /><circle cx="17" cy="14" r="1" /></svg></span><h3>Camionetas</h3><div class="price">$45.000</div><p>Incluye revisión de tracción</p><ul><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Evaluación mecánica y visual</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Escáner profesional</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Informe de resultados</li></ul><a href="https://wa.me/56951086174?text=Hola%2C%20quiero%20agendar%20una%20inspecci%C3%B3n%20pre%20compra%20para%20Camionetas%20(%2445.000)" target="_blank" rel="noreferrer">Agendar inspección <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a></article>
-<article class="price-card featured"><span class="price-tag">SERVICIO PARA MOTOS</span><span class="price-icon"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="16" r="3" /><circle cx="18" cy="16" r="3" /><path d="m8 16 3-6h3l2 6M10 10 8 7h3M13 12h5l-2-5" /></svg></span><h3>Motocicletas</h3><div class="price">$30.000</div><p>Diagnóstico específico para motos</p><ul><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Evaluación mecánica y visual</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Escáner profesional</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Informe de resultados</li></ul><a href="https://wa.me/56951086174?text=Hola%2C%20quiero%20agendar%20una%20inspecci%C3%B3n%20pre%20compra%20para%20Motocicletas%20(%2430.000)" target="_blank" rel="noreferrer">Agendar inspección <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a></article>
-            </div>
-          </div>
-        </section>
-
-
-        <section class="section process-section">
-          <div class="container">
-            <div class="split-heading">
-              <div><span class="section-kicker">Simple y sin complicaciones</span><h2>Cómo funciona</h2></div>
-              <p>Coordinamos la inspección para que llegues a la compra con información técnica clara y una recomendación honesta.</p>
-            </div>
-            <div class="process-grid">
-              <article class="process-item"><span>01</span><h3>Agenda por WhatsApp</h3><p>Indica el tipo de vehículo, ubicación y horario disponible.</p></article>
-<article class="process-item"><span>02</span><h3>Coordinamos la visita</h3><p>La inspección se realiza en terreno con el vehículo disponible.</p></article>
-<article class="process-item"><span>03</span><h3>Revisión profesional</h3><p>Evaluación mecánica, visual, eléctrica y escaneo electrónico.</p></article>
-<article class="process-item"><span>04</span><h3>Recibe el resultado</h3><p>Te explicamos los hallazgos para que decidas o negocies informado.</p></article>
-            </div>
-          </div>
-        </section>
-
-
-        <section class="section equipment-section" id="herramientas">
-          <div class="container">
-            <div class="equipment-lead">
-              <div>
-                <span class="section-kicker">Equipos y tecnología</span>
-                <h2>Herramientas profesionales, resultados confiables.</h2>
-              </div>
-              <div class="scanner-note">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2" /><path d="M8 7h8v6H8zM9 17h.01M12 17h.01M15 17h.01" /></svg>
-                <p><strong>Trabajamos con dos escáneres automotrices multimarca actualizados</strong> para ampliar la cobertura del diagnóstico y lectura de módulos.</p>
-              </div>
-            </div>
-            <div class="tool-grid">
-              <article class="tool-card"><img src="/img/herramienta-electrico.webp" alt="Diagnóstico eléctrico durante una inspección pre compra" loading="lazy" decoding="async" /><div><h3>Diagnóstico eléctrico</h3><p>Multímetro y osciloscopio para mediciones precisas.</p></div></article>
-<article class="tool-card"><img src="/img/herramienta-pintura.webp" alt="Medición de espesor de pintura durante una inspección pre compra" loading="lazy" decoding="async" /><div><h3>Espesor de pintura</h3><p>Detección de repintados y posibles reparaciones.</p></div></article>
-<article class="tool-card"><img src="/img/herramienta-endoscopio.webp" alt="Revisión con endoscopio durante una inspección pre compra" loading="lazy" decoding="async" /><div><h3>Inspección endoscópica</h3><p>Acceso visual a zonas difíciles del vehículo.</p></div></article>
-<article class="tool-card"><img src="/img/herramienta-visual.webp" alt="Inspección visual de un vehículo durante una revisión pre compra" loading="lazy" decoding="async" /><div><h3>Inspección visual</h3><p>Revisión detallada de fugas, uniones y componentes.</p></div></article>
-            </div>
-            <div class="moto-feature">
-              <div class="moto-images">
-                <img src="/img/moto-suzuki.webp" alt="Diagnóstico con escáner en motocicleta Suzuki" loading="lazy" decoding="async" />
-                <img src="/img/moto-bmw.webp" alt="Diagnóstico con escáner en motocicleta BMW" loading="lazy" decoding="async" />
-              </div>
-              <div class="moto-copy">
-                <span class="section-kicker">También para motocicletas</span>
-                <h2>Diagnóstico electrónico específico para motos</h2>
-                <p>Escáner Thinkcar multimarca actualizado para lectura de módulos, códigos de falla e informe de salud en motocicletas compatibles.</p>
-                <ul>
-                  <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Lectura y revisión de códigos DTC</li>
-                  <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Evaluación de módulos electrónicos</li>
-                  <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Resultado explicado de forma clara</li>
-                </ul>
-                <a class="text-link" href="https://wa.me/56951086174?text=Hola%2C%20quiero%20consultar%20por%20una%20inspecci%C3%B3n%20pre%20compra%20para%20una%20motocicleta" target="_blank" rel="noreferrer">Consultar por una moto <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
-              </div>
-            </div>
-          </div>
-        </section>
-
-
-        <section class="section faq-section" id="preguntas">
-          <div class="container faq-layout">
-            <div class="faq-intro">
-              <span class="section-kicker">Antes de agendar</span>
-              <h2>Preguntas frecuentes</h2>
-              <p>Si aún tienes dudas, escríbenos directamente. Te responderemos con la información necesaria para coordinar.</p>
-              <a class="text-link" href="https://wa.me/56951086174?text=Hola%2C%20tengo%20una%20consulta%20sobre%20la%20inspecci%C3%B3n%20pre%20compra" target="_blank" rel="noreferrer">Hacer una consulta <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
-            </div>
-            <div class="faq-list">
-              <article class="faq-item open"><button type="button" aria-expanded="true"><span>¿Dónde se realiza la inspección?</span><b>−</b></button><div><p>La revisión se realiza en terreno, en Puerto Montt, Puerto Varas, Alerce, Llanquihue, Frutillar, Fresia, Los Muermos, Calbuco y Chiloé. Coordinamos el lugar con el comprador y el vendedor del vehículo.</p></div></article>
-<article class="faq-item"><button type="button" aria-expanded="false"><span>¿Qué es una revisión pre compra?</span><b>+</b></button><div><p>Es la inspección técnica y detallada de un vehículo usado antes de comprarlo, para conocer su estado real: revisión mecánica, visual y eléctrica, más diagnóstico electrónico con escáner actualizado. También se le llama inspección precompra o evaluación mecánica de autos usados.</p></div></article>
-<article class="faq-item"><button type="button" aria-expanded="false"><span>¿Cuál es el valor de la inspección pre compra?</span><b>+</b></button><div><p>Autos y SUV $40.000, camionetas $45.000 y motocicletas $30.000. Valores dentro de Puerto Montt, fuera de la ciudad tiene un valor adicional por concepto de traslado.</p></div></article>
-<article class="faq-item"><button type="button" aria-expanded="false"><span>¿Cuánto demora?</span><b>+</b></button><div><p>Habitualmente entre 40 minutos y 1 hora, dependiendo del tipo, estado y complejidad del vehículo o motocicleta.</p></div></article>
-<article class="faq-item"><button type="button" aria-expanded="false"><span>¿Qué recibo al finalizar?</span><b>+</b></button><div><p>Recibes una explicación profesional de los hallazgos encontrados, se entrega un informe en formato PDF con el resultado de la inspección.</p></div></article>
-<article class="faq-item"><button type="button" aria-expanded="false"><span>¿La inspección garantiza que el vehículo no tendrá fallas?</span><b>+</b></button><div><p>La inspección reduce significativamente el riesgo y refleja el estado observable al momento de la revisión. No reemplaza una garantía mecánica futura.</p></div></article>
-<article class="faq-item"><button type="button" aria-expanded="false"><span>¿También revisan motocicletas?</span><b>+</b></button><div><p>Sí. Se realiza inspección pre compra y diagnóstico electrónico para motocicletas compatibles, con escáner Thinkcar multimarca actualizado.</p></div></article>
-            </div>
-          </div>
-        </section>
-
-
-        <section class="final-cta" data-nosnippet>
+<section class="final-cta" data-nosnippet>
           <div class="container final-cta-inner">
             <div>
-              <span class="section-kicker light">¿Vas a comprar un vehículo?</span>
-              <h2>Decide con información,<br>no con suposiciones.</h2>
-              <p>Agenda tu inspección pre compra en Puerto Montt y alrededores.</p>
+              <span class="section-kicker light">¿No sabes cuál elegir?</span>
+              <h2>Cuéntanos tu caso,<br>te orientamos.</h2>
+              <p>Escríbenos por WhatsApp y te indicamos el servicio que necesitas.</p>
             </div>
             <div class="final-actions">
-              <a class="button button-light" href="https://wa.me/56951086174?text=Hola%2C%20quiero%20agendar%20una%20inspecci%C3%B3n%20pre%20compra" target="_blank" rel="noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 5.4 16A8.5 8.5 0 1 1 9 20Z" /><path d="M9 8c.4 3 2 4.6 5 5" /></svg> Agendar por WhatsApp</a>
+              <a class="button button-light" href="https://wa.me/56951086174?text=Hola%2C%20quiero%20consultar%20por%20sus%20servicios" target="_blank" rel="noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 5.4 16A8.5 8.5 0 1 1 9 20Z" /><path d="M9 8c.4 3 2 4.6 5 5" /></svg> Agendar por WhatsApp</a>
               <a class="phone-link" href="tel:+56951086174"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-4-2-2 2c-3.8-1.6-6.4-4.2-8-8l2-2Z" /></svg> +56 9 5108 6174</a>
             </div>
           </div>
         </section>
       </main>
 
-            <footer>
+      <footer>
         <div class="container footer-grid" data-nosnippet>
           <div class="footer-brand">
             <img class="brand-logo" src="/img/logo.webp" alt="Logo Servicio Técnico Kayser" width="46" height="46" />
@@ -693,7 +566,7 @@ footer::before{ content:""; position:absolute; top:0; left:0; right:0; height:1p
         <div class="container footer-bottom" data-nosnippet>© 2026 Servicio Técnico Kayser · Servicio Automotriz Profesional.</div>
       </footer>
 
-            <a class="floating-whatsapp" href="https://wa.me/56951086174?text=Hola%2C%20quiero%20agendar%20una%20inspecci%C3%B3n%20pre%20compra" target="_blank" rel="noreferrer" aria-label="Agendar por WhatsApp">
+      <a class="floating-whatsapp" href="https://wa.me/56951086174?text=Hola%2C%20quiero%20agendar%20una%20inspecci%C3%B3n%20pre%20compra" target="_blank" rel="noreferrer" aria-label="Agendar por WhatsApp">
         <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 5.4 16A8.5 8.5 0 1 1 9 20Z" /><path d="M9 8c.4 3 2 4.6 5 5" /></svg><span>Agendar</span>
       </a>
     </div>
@@ -712,6 +585,5 @@ footer::before{ content:""; position:absolute; top:0; left:0; right:0; height:1p
     if(!was){it.classList.add('open');b.setAttribute('aria-expanded','true');it.querySelector('b').textContent='\u2212';}
   });});
 })();
-</script>
-</body>
+</script></body>
 </html>
