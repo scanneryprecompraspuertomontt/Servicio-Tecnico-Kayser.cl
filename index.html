@@ -496,6 +496,17 @@ footer::before{ content:""; position:absolute; top:0; left:0; right:0; height:1p
   .review-g { flex: 0 0 82%; scroll-snap-align: start; }
 }
 </style>
+<style>
+.svc-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:0 0 80px}
+.svc-link{display:block;background:#fff;border:1px solid #dcdce0;border-radius:6px;overflow:hidden;color:#111114;transition:border-color .2s,transform .2s,box-shadow .2s}
+.svc-link:hover{border-color:#e3151c;transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.12)}
+.svc-link img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.svc-link div{padding:18px 20px 20px}
+.svc-link h3{font-size:1.45rem;line-height:1.15;margin:0 0 8px;text-transform:uppercase}
+.svc-link span{color:#e3151c;font-weight:700;font-size:.95rem}
+@media(max-width:900px){.svc-cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.svc-cards{grid-template-columns:1fr;margin-bottom:56px}}
+</style>
 </head>
 <body>
 <div class="site-shell">
@@ -506,7 +517,6 @@ footer::before{ content:""; position:absolute; top:0; left:0; right:0; height:1p
             <span><strong>Inspección Pre Compra</strong> <small>Puerto Montt</small></span>
           </a>
           <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
-            <a href="#servicio">El servicio</a>
             <a href="/servicios/">Servicios</a>
             <a href="#valores">Valores</a>
             <a href="#herramientas">Equipamiento</a>
@@ -597,6 +607,19 @@ footer::before{ content:""; position:absolute; top:0; left:0; right:0; height:1p
                 <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Buscas argumentos técnicos para negociar el precio.</li>
                 <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Prefieres decidir con datos y no solo con apariencia.</li>
               </ul>
+            </div>
+
+            <div class="review-heading">
+              <div><span class="section-kicker">Lo que hacemos</span><h2>Servicios que realizamos</h2></div>
+              <p>Elige el servicio que necesitas y conoce los detalles.</p>
+            </div>
+            <div class="svc-cards">
+              <a class="svc-link" href="/servicios/escaner-automotriz/"><img src="img/servicio-escaner-automotriz.webp" alt="Escáner automotriz con pantalla de diagnóstico sobre el volante de un Mercedes-Benz" width="720" height="720" loading="lazy" decoding="async" /><div><h3>Escáner automotriz</h3><span>Ver servicio →</span></div></a>
+              <a class="svc-link" href="/servicios/escaner-motos/"><img src="img/servicio-escaner-motos.webp" alt="Escáner Thinkcar conectado a una motocicleta BMW para diagnóstico electrónico" width="720" height="720" loading="lazy" decoding="async" /><div><h3>Escáner de motos</h3><span>Ver servicio →</span></div></a>
+              <a class="svc-link" href="/servicios/escaner-camiones/"><img src="img/servicio-escaner-camiones.webp" alt="Escáner con lista de módulos del camión sobre el volante" width="720" height="720" loading="lazy" decoding="async" /><div><h3>Escáner para camiones</h3><span>Ver servicio →</span></div></a>
+              <a class="svc-link" href="/servicios/mecanica-motos/"><img src="img/servicio-mecanica-motos.webp" alt="Motor de motocicleta abierto durante una revisión mecánica" width="720" height="720" loading="lazy" decoding="async" /><div><h3>Mecánica de motos</h3><span>Ver servicio →</span></div></a>
+              <a class="svc-link" href="/servicios/mecanica-automotriz/"><img src="img/servicio-mecanica-automotriz.webp" alt="Kit de embrague montado en un auto durante una reparación" width="720" height="720" loading="lazy" decoding="async" /><div><h3>Mecánica de autos</h3><span>Ver servicio →</span></div></a>
+              <a class="svc-link" href="/servicios/mecanica-motores-fuera-de-borda/"><img src="img/servicio-mecanica-fuera-de-borda.webp" alt="Prueba de compresión con manómetro en un motor fuera de borda Mercury" width="720" height="720" loading="lazy" decoding="async" /><div><h3>Mecánica motores fuera de borda</h3><span>Ver servicio →</span></div></a>
             </div>
 
             <div class="review-heading">
