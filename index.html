@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Inspección Pre Compra de Autos y Motos en Puerto Montt</title>
-<meta name="description" content="Elige tu tipo de vehículo. Autos y SUV $40.000, Inspección completa en terreno ; Camionetas $45.000. Incluye revisión de tracción ; Motocicletas. $30.000" />
+<meta name="description" content="Elige tu servicio. Estándar $100.000, 160 puntos de revisión ; Completo $140.000, 250 puntos y 4 informes ; Motocicletas $45.000" />
 <link rel="canonical" href="https://serviciotecnicokayser.cl/" />
 <link rel="icon" type="image/x-icon" href="favicon.ico" sizes="16x16 32x32" />
 <link rel="shortcut icon" href="favicon.ico" />
@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
 <meta property="og:site_name" content="Servicio Técnico Kayser" />
 <meta property="og:title" content="Inspección Pre Compra de Autos y Motos en Puerto Montt" />
-<meta property="og:description" content="Elige tu tipo de vehículo. Autos y SUV $40.000, Inspección completa en terreno ; Camionetas $45.000. Incluye revisión de tracción ; Motocicletas. $30.000" />
+<meta property="og:description" content="Elige tu servicio. Estándar $100.000, 160 puntos de revisión ; Completo $140.000, 250 puntos y 4 informes ; Motocicletas $45.000" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://serviciotecnicokayser.cl/" />
 <meta property="og:image" content="https://serviciotecnicokayser.cl/img/og.jpg" />
@@ -32,11 +32,11 @@
   "@context": "https://schema.org",
   "@type": "AutomotiveBusiness",
   "name": "Servicio Técnico Kayser",
-  "description": "Inspección pre compra en terreno de autos y motos en Puerto Montt, a cargo de un Ingeniero en Mecánica Automotriz y Autotrónica. Revisión de motor, transmisión, frenos, suspensión, dirección, neumáticos y escáner de fallas. Autos y SUV $40.000, camionetas $45.000, motos $30.000",
+  "description": "Inspección pre compra en terreno de autos y motos en Puerto Montt, a cargo de un Ingeniero en Mecánica Automotriz y Autotrónica. Revisión de motor, transmisión, frenos, suspensión, dirección, neumáticos y escáner de fallas. servicio estándar $100.000 (160 puntos de revisión), servicio completo $140.000 (250 puntos de revisión y 4 informes), motos $45.000",
   "url": "https://serviciotecnicokayser.cl",
   "image": "https://serviciotecnicokayser.cl/img/og.jpg",
   "telephone": "+56951086174",
-  "priceRange": "$30.000 - $45.000",
+  "priceRange": "$45.000 - $140.000",
   "address": { "@type": "PostalAddress", "addressLocality": "Puerto Montt", "addressRegion": "Los Lagos", "addressCountry": "CL" },
   "areaServed": [ {"@type":"City","name":"Puerto Montt"}, {"@type":"City","name":"Puerto Varas"}, {"@type":"City","name":"Alerce"}, {"@type":"City","name":"Llanquihue"}, {"@type":"City","name":"Frutillar"}, {"@type":"City","name":"Fresia"},{"@type":"City","name":"Los Muermos"}, {"@type":"City","name":"Calbuco"}, {"@type":"City","name":"Chiloé"}],
   "sameAs": [
@@ -507,6 +507,15 @@ footer::before{ content:""; position:absolute; top:0; left:0; right:0; height:1p
 @media(max-width:900px){.svc-cards{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.svc-cards{grid-template-columns:1fr;margin-bottom:56px}}
 </style>
+<style>
+.price-card{display:flex;flex-direction:column}
+.price-card > a{margin-top:auto}
+.price-card li{align-items:flex-start}
+.price-card li svg{flex:none;margin-top:2px}
+.price-card > p{line-height:1.5}
+.price-points{display:block;margin-bottom:6px;color:var(--red);font-family:'Barlow Condensed';font-size:1.4rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase}
+.price-card li strong{color:#fff}
+</style>
 </head>
 <body>
 <div class="site-shell">
@@ -564,23 +573,12 @@ footer::before{ content:""; position:absolute; top:0; left:0; right:0; height:1p
           </div>
         </section>
 
-                <section class="reviews-strip" id="resenas" aria-label="Reseñas de clientes en Google" hidden>
-          <div class="container">
-            <div class="reviews-top">
-              <div><span class="section-kicker">Reseñas en Google</span><h2 class="reviews-title">Lo que dicen nuestros clientes</h2></div>
-              <div class="reviews-right">
-                <div class="reviews-score"><strong id="rvScore"></strong><div><span class="stars" id="rvStars" aria-hidden="true"></span><small id="rvCount"></small></div></div>
-                <a class="button button-ghost button-small" id="rvLink" href="https://www.google.com/maps/place/?q=place_id:ChIJzcy16SU7GJYRyTLFNdkMpzQ" target="_blank" rel="noopener noreferrer">Ver todas en Google</a>
-              </div>
-            </div>
-            <div class="reviews-track" id="rvTrack"></div>
-          </div>
-        </section>
+                
 
         <section class="proof-strip" data-nosnippet>
           <div class="container proof-grid">
-            <div><strong>40–60 min</strong><span>Duración aproximada</span></div>
-            <div><strong>3 tipos</strong><span>Autos, camionetas y motos</span></div>
+            <div><strong>1 h – 1 h 30</strong><span>Duración aproximada</span></div>
+            <div><strong>3 opciones</strong><span>Estándar, completo y motos</span></div>
             <div><strong>Diagnóstico DTC</strong><span>Lectura electrónica profesional</span></div>
             <div><strong>En terreno</strong><span>Puerto Montt y alrededores</span></div>
           </div>
@@ -643,14 +641,27 @@ footer::before{ content:""; position:absolute; top:0; left:0; right:0; height:1p
           <div class="container">
             <div class="center-heading">
               <span class="section-kicker">Valores del servicio</span>
-              <h2>Elige tu tipo de vehículo</h2>
+              <h2>Elige tu servicio</h2>
               <p>Los valores para los servicios de inspección pre compra de vehículos se mantienen dentro de Puerto Montt, fuera de la ciudad se agregan valores adicionales por concepto de traslado.</p>
             </div>
             <div class="price-grid">
-              <article class="price-card"><span class="price-icon"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 11 1.5-4h11l1.5 4" /><path d="M3 11h18v6H3z" /><path d="M5 17v2M19 17v2" /><circle cx="7" cy="14" r="1" /><circle cx="17" cy="14" r="1" /></svg></span><h3>Autos y SUV</h3><div class="price">$40.000</div><p>Inspección completa en terreno</p><ul><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Evaluación mecánica y visual</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Escáner profesional</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Informe de resultados</li></ul><a href="https://wa.me/56951086174?text=Hola%2C%20quiero%20agendar%20una%20inspecci%C3%B3n%20pre%20compra%20para%20Autos%20y%20SUV%20(%2440.000)" target="_blank" rel="noreferrer">Agendar inspección <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a></article>
-<article class="price-card"><span class="price-icon"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 11 1.5-4h11l1.5 4" /><path d="M3 11h18v6H3z" /><path d="M5 17v2M19 17v2" /><circle cx="7" cy="14" r="1" /><circle cx="17" cy="14" r="1" /></svg></span><h3>Camionetas</h3><div class="price">$45.000</div><p>Incluye revisión de tracción</p><ul><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Evaluación mecánica y visual</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Escáner profesional</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Informe de resultados</li></ul><a href="https://wa.me/56951086174?text=Hola%2C%20quiero%20agendar%20una%20inspecci%C3%B3n%20pre%20compra%20para%20Camionetas%20(%2445.000)" target="_blank" rel="noreferrer">Agendar inspección <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a></article>
-<article class="price-card featured"><span class="price-tag">SERVICIO PARA MOTOS</span><span class="price-icon"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="16" r="3" /><circle cx="18" cy="16" r="3" /><path d="m8 16 3-6h3l2 6M10 10 8 7h3M13 12h5l-2-5" /></svg></span><h3>Motocicletas</h3><div class="price">$30.000</div><p>Diagnóstico específico para motos</p><ul><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Evaluación mecánica y visual</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Escáner profesional</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg> Informe de resultados</li></ul><a href="https://wa.me/56951086174?text=Hola%2C%20quiero%20agendar%20una%20inspecci%C3%B3n%20pre%20compra%20para%20Motocicletas%20(%2430.000)" target="_blank" rel="noreferrer">Agendar inspección <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a></article>
+              <article class="price-card"><span class="price-icon"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 11 1.5-4h11l1.5 4" /><path d="M3 11h18v6H3z" /><path d="M5 17v2M19 17v2" /><circle cx="7" cy="14" r="1" /><circle cx="17" cy="14" r="1" /></svg></span><h3>Servicio estándar</h3><div class="price">$100.000</div><p><strong class="price-points">160 puntos de revisión</strong>Revisión estimada de 1 hora por Ingeniero en Mecánica Automotriz y Autotrónica</p><ul><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg><span>Prueba de ruta</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg><span>Revisión con escáner profesional actualizado</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg><span>Revisión con tester</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg><span>Inspección de suspensión, dirección y frenos</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg><span>Inspección de motor y caja de cambios; en 4x4, también caja de transferencia, diferencial y cardán</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg><span>Incluye informe de escáner e informe técnico con fotos</span></li></ul><a href="https://wa.me/56951086174?text=Hola%2C%20quiero%20agendar%20una%20inspecci%C3%B3n%20pre%20compra%3A%20Servicio%20est%C3%A1ndar%20%28%24100.000%29" target="_blank" rel="noreferrer">Agendar inspección <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a></article>
+<article class="price-card"><span class="price-icon"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 11 1.5-4h11l1.5 4" /><path d="M3 11h18v6H3z" /><path d="M5 17v2M19 17v2" /><circle cx="7" cy="14" r="1" /><circle cx="17" cy="14" r="1" /></svg></span><h3>Servicio completo</h3><div class="price">$140.000</div><p><strong class="price-points">250 puntos de revisión</strong>Revisión estimada de 1 hora 30 minutos por Ingeniero en Mecánica Automotriz y Autotrónica</p><ul><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg><span>Prueba de ruta</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg><span>Revisión con escáner profesional actualizado</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg><span>Revisión con tester</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg><span>Inspección de suspensión, dirección y frenos</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg><span>Inspección de motor y caja de cambios; en 4x4, también caja de transferencia, diferencial y cardán</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg><span><strong>Incluye 4 informes:</strong> informe técnico de escáner, informe técnico hecho por el profesional, informe Autofact y certificado de multas</span></li></ul><a href="https://wa.me/56951086174?text=Hola%2C%20quiero%20agendar%20una%20inspecci%C3%B3n%20pre%20compra%3A%20Servicio%20completo%20%28%24140.000%29" target="_blank" rel="noreferrer">Agendar inspección <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a></article>
+<article class="price-card featured"><span class="price-tag">SERVICIO PARA MOTOS</span><span class="price-icon"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="16" r="3" /><circle cx="18" cy="16" r="3" /><path d="m8 16 3-6h3l2 6M10 10 8 7h3M13 12h5l-2-5" /></svg></span><h3>Motocicletas</h3><div class="price">$45.000</div><p><strong class="price-points">Diagnóstico específico para motos</strong>Revisión estimada de 1 hora por Ingeniero en Mecánica Automotriz y Autotrónica</p><ul><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg><span>Prueba de ruta</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg><span>Revisión con escáner profesional actualizado</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg><span>Revisión con tester</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg><span>Inspección de suspensión, dirección y frenos</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg><span>Inspección de motor y transmisión</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg><span>Incluye informe de escáner e informe técnico con fotos</span></li></ul><a href="https://wa.me/56951086174?text=Hola%2C%20quiero%20agendar%20una%20inspecci%C3%B3n%20pre%20compra%3A%20Motocicletas%20%28%2445.000%29" target="_blank" rel="noreferrer">Agendar inspección <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a></article>
             </div>
+          </div>
+        </section>
+
+        <section class="reviews-strip" id="resenas" aria-label="Reseñas de clientes en Google" hidden>
+          <div class="container">
+            <div class="reviews-top">
+              <div><span class="section-kicker">Reseñas en Google</span><h2 class="reviews-title">Lo que dicen nuestros clientes</h2></div>
+              <div class="reviews-right">
+                <div class="reviews-score"><strong id="rvScore"></strong><div><span class="stars" id="rvStars" aria-hidden="true"></span><small id="rvCount"></small></div></div>
+                <a class="button button-ghost button-small" id="rvLink" href="https://www.google.com/maps/place/?q=place_id:ChIJzcy16SU7GJYRyTLFNdkMpzQ" target="_blank" rel="noopener noreferrer">Ver todas en Google</a>
+              </div>
+            </div>
+            <div class="reviews-track" id="rvTrack"></div>
           </div>
         </section>
 
@@ -742,9 +753,9 @@ footer::before{ content:""; position:absolute; top:0; left:0; right:0; height:1p
             <div class="faq-list">
               <article class="faq-item open"><button type="button" aria-expanded="true"><span>¿Dónde se realiza la inspección?</span><b>−</b></button><div><p>La revisión se realiza en terreno, en Puerto Montt, Puerto Varas, Alerce, Llanquihue, Frutillar, Fresia, Los Muermos, Calbuco y Chiloé. Coordinamos el lugar con el comprador y el vendedor del vehículo.</p></div></article>
 <article class="faq-item"><button type="button" aria-expanded="false"><span>¿Qué es una revisión pre compra?</span><b>+</b></button><div><p>Es la inspección técnica y detallada de un vehículo usado antes de comprarlo, para conocer su estado real: revisión mecánica, visual y eléctrica, más diagnóstico electrónico con escáner actualizado. También se le llama inspección precompra o evaluación mecánica de autos usados.</p></div></article>
-<article class="faq-item"><button type="button" aria-expanded="false"><span>¿Cuál es el valor de la inspección pre compra?</span><b>+</b></button><div><p>Autos y SUV $40.000, camionetas $45.000 y motocicletas $30.000. Valores dentro de Puerto Montt, fuera de la ciudad tiene un valor adicional por concepto de traslado.</p></div></article>
-<article class="faq-item"><button type="button" aria-expanded="false"><span>¿Cuánto demora?</span><b>+</b></button><div><p>Habitualmente entre 40 minutos y 1 hora, dependiendo del tipo, estado y complejidad del vehículo o motocicleta.</p></div></article>
-<article class="faq-item"><button type="button" aria-expanded="false"><span>¿Qué recibo al finalizar?</span><b>+</b></button><div><p>Recibes una explicación profesional de los hallazgos encontrados, se entrega un informe en formato PDF con el resultado de la inspección.</p></div></article>
+<article class="faq-item"><button type="button" aria-expanded="false"><span>¿Cuál es el valor de la inspección pre compra?</span><b>+</b></button><div><p>Servicio estándar $100.000 (160 puntos de revisión), servicio completo $140.000 (250 puntos de revisión y 4 informes) y motocicletas $45.000. Valores dentro de Puerto Montt, fuera de la ciudad tiene un valor adicional por concepto de traslado.</p></div></article>
+<article class="faq-item"><button type="button" aria-expanded="false"><span>¿Cuánto demora?</span><b>+</b></button><div><p>El servicio estándar y el de motocicletas demoran aproximadamente 1 hora, y el servicio completo aproximadamente 1 hora 30 minutos, según el estado y la complejidad del vehículo.</p></div></article>
+<article class="faq-item"><button type="button" aria-expanded="false"><span>¿Qué recibo al finalizar?</span><b>+</b></button><div><p>Recibes una explicación profesional de los hallazgos encontrados, el servicio estándar incluye informe de escáner e informe técnico con fotos, y el servicio completo incluye 4 informes: informe técnico de escáner, informe técnico hecho por el profesional, informe Autofact y certificado de multas.</p></div></article>
 <article class="faq-item"><button type="button" aria-expanded="false"><span>¿La inspección garantiza que el vehículo no tendrá fallas?</span><b>+</b></button><div><p>La inspección reduce significativamente el riesgo y refleja el estado observable al momento de la revisión. No reemplaza una garantía mecánica futura.</p></div></article>
 <article class="faq-item"><button type="button" aria-expanded="false"><span>¿También revisan motocicletas?</span><b>+</b></button><div><p>Sí. Se realiza inspección pre compra y diagnóstico electrónico para motocicletas compatibles, con escáner Thinkcar multimarca actualizado.</p></div></article>
             </div>
